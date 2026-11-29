@@ -5,10 +5,10 @@
       "README.md": "04dbb2105be95acbdbabeb9e5862dad46092438d"
     },
     "README.md": {
-      "": "a245d7d05fd7765507e8d70ba641e585155d0bf0"
+      "": "17f465a314f598e02887cc12030a1294736c62b4"
     },
     "stats.json": {
-      "": "4491b48b5802ea4665c6ad746cf99717b498c1ec"
+      "": "9795331c50aa37d38e8dcb6e8b2d8bf91e7769c2"
     },
     "generate-parentheses": {
       "generate-parentheses.cpp": "fe120be7395f1e864b3775799bdfb9b7f162face",
@@ -218,8 +218,12 @@
     "maximum-number-of-items-from-sale-ii": {
       "maximum-number-of-items-from-sale-ii.cpp": "caa811fcd8a674023d725fd355af9ab15c8381b6",
       "README.md": "0bdaf57dbac24055ce7f3db4bd86afbd51e59f95"
+    },
+    "process-restricted-friend-requests": {
+      "process-restricted-friend-requests.cpp": "475a602a6162984be81a3e1b46d3d5848d9b2ee9",
+      "README.md": "ef1a337a343f9a5eaa7b2bcda1fd719c2eb45c99"
     }
   },
-  "solved": 53,
+  "solved": 54,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0Ijp0cnVlLCJzeW5jSGlzdG9yaWNhbE9uVmlldyI6ZmFsc2UsImRlc2t0b3BOb3RpZmljYXRpb25zIjpmYWxzZSwidGhlbWUiOiJhbW9sZWQifQ=="
 }

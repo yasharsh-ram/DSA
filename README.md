@@ -176,6 +176,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | LeetCode #4104 | [C++](./leetcode/Medium/shortest-path-with-at-most-k-consecutive-identical-characters/shortest-path-with-at-most-k-consecutive-identical-characters.cpp) |
+| 2 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | LeetCode #2198 | [C++](./leetcode/Hard/process-restricted-friend-requests/process-restricted-friend-requests.cpp) |
 
 ## Greedy
 
@@ -383,6 +384,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 2 | [Number of Closed Islands](https://leetcode.com/problems/number-of-closed-islands/) | LeetCode #1380 | [C++](./leetcode/Medium/number-of-closed-islands/number-of-closed-islands.cpp) |
 | 3 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | LeetCode #3823 | [C++](./leetcode/Medium/count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.cpp) |
 | 4 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
+| 5 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | LeetCode #2198 | [C++](./leetcode/Hard/process-restricted-friend-requests/process-restricted-friend-requests.cpp) |
 
 ---
 *Synced automatically using [CodeSync](https://github.com/pardeep1916P/codeSync).*
