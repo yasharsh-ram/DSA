@@ -40,6 +40,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 32 | [Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | LeetCode #3298 | [C++](./leetcode/Hard/maximize-consecutive-elements-in-an-array-after-modification/maximize-consecutive-elements-in-an-array-after-modification.cpp) |
 | 33 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | LeetCode #3742 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.cpp) |
 | 34 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | LeetCode #3745 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.cpp) |
+| 35 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | LeetCode #1459 | [C++](./leetcode/Medium/apply-discount-every-n-orders/apply-discount-every-n-orders.cpp) |
 
 ## Backtracking
 
@@ -128,6 +129,12 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 3 | [Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | LeetCode #4209 | [C++](./leetcode/Hard/palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.cpp) |
 | 4 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
 
+## Design
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | LeetCode #1459 | [C++](./leetcode/Medium/apply-discount-every-n-orders/apply-discount-every-n-orders.cpp) |
+
 ## Divide and Conquer
 
 | # | Problem | Platform | Language |
@@ -203,6 +210,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 3 | [Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | LeetCode #3847 | [C++](./leetcode/Medium/minimum-swaps-to-sort-by-digit-sum/minimum-swaps-to-sort-by-digit-sum.cpp) |
 | 4 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) | LeetCode #3717 | [C++](./leetcode/Hard/minimum-operations-to-make-elements-within-k-subarrays-equal/minimum-operations-to-make-elements-within-k-subarrays-equal.cpp) |
 | 5 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | LeetCode #2833 | [C++](./leetcode/Medium/count-zero-request-servers/count-zero-request-servers.cpp) |
+| 6 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | LeetCode #1459 | [C++](./leetcode/Medium/apply-discount-every-n-orders/apply-discount-every-n-orders.cpp) |
 
 ## Heap (Priority Queue)
 
