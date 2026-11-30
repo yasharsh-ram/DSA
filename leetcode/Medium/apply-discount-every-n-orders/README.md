@@ -99,7 +99,7 @@ public:
         }
     }
     
-    double getBill(vector<int> product, vector<int> amount) {
+    double getBill(const vector<int> product,const vector<int> amount) {
         custcnt++;
         double bill=0;
         for(int i=0;i<product.size();i++){

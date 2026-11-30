@@ -8,7 +8,7 @@
       "": "cea891ae677de0c30456afed4e0acf30e78d2a1e"
     },
     "stats.json": {
-      "": "a177f457f791d3c49162625fb10966d4ee7d6622"
+      "": "c723fc2fb5f0a0bf1759d59f73f36e801a951eaa"
     },
     "generate-parentheses": {
       "generate-parentheses.cpp": "fe120be7395f1e864b3775799bdfb9b7f162face",
@@ -224,8 +224,8 @@
       "README.md": "ef1a337a343f9a5eaa7b2bcda1fd719c2eb45c99"
     },
     "apply-discount-every-n-orders": {
-      "apply-discount-every-n-orders.cpp": "2902d27d96e3d97a9ccf546665d526d3e8b66219",
-      "README.md": "eff5540f64b6d6361d01ff6b186f6203b108e456"
+      "apply-discount-every-n-orders.cpp": "ebc2831d5938b93af2b647c7c39e7c2dda67839f",
+      "README.md": "21e07f848ad627b5bc2f74b431e0b1b5112e5a76"
     }
   },
   "solved": 55,
