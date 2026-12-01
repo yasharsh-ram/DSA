@@ -63,6 +63,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 1 | [Minimum Sum of Squared Difference](https://leetcode.com/problems/minimum-sum-of-squared-difference/) | LeetCode #2418 | [C++](./leetcode/Medium/minimum-sum-of-squared-difference/minimum-sum-of-squared-difference.cpp) |
 | 2 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | LeetCode #2210 | [C++](./leetcode/Easy/find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.cpp) |
 | 3 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | LeetCode #1486 | [C++](./leetcode/Easy/find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.cpp) |
+| 4 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
 
 ## Binary Search Tree
 
@@ -113,6 +114,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | :--- | :--- | :--- | :--- |
 | 1 | [Number of Ways to Reorder Array to Get Same BST](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/) | LeetCode #1692 | [C++](./leetcode/Hard/number-of-ways-to-reorder-array-to-get-same-bst/number-of-ways-to-reorder-array-to-get-same-bst.cpp) |
 | 2 | [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/) | LeetCode #2324 | [C++](./leetcode/Medium/find-triangular-sum-of-an-array/find-triangular-sum-of-an-array.cpp) |
+| 3 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
 
 ## Counting
 
@@ -164,6 +166,12 @@ This repository contains my solutions to coding problems from platforms like Lee
 | :--- | :--- | :--- | :--- |
 | 1 | [Sum of Squares of Special Elements ](https://leetcode.com/problems/sum-of-squares-of-special-elements/) | LeetCode #2844 | [C++](./leetcode/Easy/sum-of-squares-of-special-elements/sum-of-squares-of-special-elements.cpp) |
 
+## Euclidean Algorithm
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
+
 ## Fermat's Little Theorem
 
 | # | Problem | Platform | Language |
@@ -184,6 +192,12 @@ This repository contains my solutions to coding problems from platforms like Lee
 | :--- | :--- | :--- | :--- |
 | 1 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | LeetCode #4104 | [C++](./leetcode/Medium/shortest-path-with-at-most-k-consecutive-identical-characters/shortest-path-with-at-most-k-consecutive-identical-characters.cpp) |
 | 2 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | LeetCode #2198 | [C++](./leetcode/Hard/process-restricted-friend-requests/process-restricted-friend-requests.cpp) |
+
+## Greatest Common Divisor
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
 
 ## Greedy
 
@@ -223,6 +237,18 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 5 | [Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | LeetCode #1710 | [C++](./leetcode/Hard/find-servers-that-handled-most-number-of-requests/find-servers-that-handled-most-number-of-requests.cpp) |
 | 6 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | LeetCode #3745 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.cpp) |
 
+## Inclusion-Exclusion Principle
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
+
+## Least Common Multiple
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
+
 ## Math
 
 | # | Problem | Platform | Language |
@@ -238,6 +264,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 9 | [Number of Sub-arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | LeetCode #1631 | [C++](./leetcode/Medium/number-of-sub-arrays-with-odd-sum/number-of-sub-arrays-with-odd-sum.cpp) |
 | 10 | [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/) | LeetCode #2324 | [C++](./leetcode/Medium/find-triangular-sum-of-an-array/find-triangular-sum-of-an-array.cpp) |
 | 11 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | LeetCode #3625 | [C++](./leetcode/Easy/stone-removal-game/stone-removal-game.cpp) |
+| 12 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
 
 ## Matrix
 
@@ -272,6 +299,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/) | LeetCode #2324 | [C++](./leetcode/Medium/find-triangular-sum-of-an-array/find-triangular-sum-of-an-array.cpp) |
+| 2 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
 
 ## Ordered Set
 
