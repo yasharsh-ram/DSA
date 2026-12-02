@@ -41,6 +41,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 33 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | LeetCode #3742 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.cpp) |
 | 34 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | LeetCode #3745 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.cpp) |
 | 35 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | LeetCode #1459 | [C++](./leetcode/Medium/apply-discount-every-n-orders/apply-discount-every-n-orders.cpp) |
+| 36 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 
 ## Backtracking
 
@@ -107,6 +108,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 2 | [Number of Closed Islands](https://leetcode.com/problems/number-of-closed-islands/) | LeetCode #1380 | [C++](./leetcode/Medium/number-of-closed-islands/number-of-closed-islands.cpp) |
 | 3 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | LeetCode #3823 | [C++](./leetcode/Medium/count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.cpp) |
 | 4 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
+| 5 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 
 ## Combinatorics
 
@@ -130,6 +132,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 2 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | LeetCode #3823 | [C++](./leetcode/Medium/count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.cpp) |
 | 3 | [Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | LeetCode #4209 | [C++](./leetcode/Hard/palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.cpp) |
 | 4 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
+| 5 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 
 ## Design
 
@@ -225,6 +228,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 4 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) | LeetCode #3717 | [C++](./leetcode/Hard/minimum-operations-to-make-elements-within-k-subarrays-equal/minimum-operations-to-make-elements-within-k-subarrays-equal.cpp) |
 | 5 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | LeetCode #2833 | [C++](./leetcode/Medium/count-zero-request-servers/count-zero-request-servers.cpp) |
 | 6 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | LeetCode #1459 | [C++](./leetcode/Medium/apply-discount-every-n-orders/apply-discount-every-n-orders.cpp) |
+| 7 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 
 ## Heap (Priority Queue)
 
@@ -366,6 +370,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 8 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | LeetCode #2706 | [C++](./leetcode/Medium/minimum-score-by-changing-two-elements/minimum-score-by-changing-two-elements.cpp) |
 | 9 | [Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | LeetCode #3298 | [C++](./leetcode/Hard/maximize-consecutive-elements-in-an-array-after-modification/maximize-consecutive-elements-in-an-array-after-modification.cpp) |
 | 10 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | LeetCode #3745 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.cpp) |
+| 11 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 
 ## Stack
 
@@ -398,6 +403,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 12 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | LeetCode #4104 | [C++](./leetcode/Medium/shortest-path-with-at-most-k-consecutive-identical-characters/shortest-path-with-at-most-k-consecutive-identical-characters.cpp) |
 | 13 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | LeetCode #2361 | [C++](./leetcode/Easy/calculate-digit-sum-of-a-string/calculate-digit-sum-of-a-string.cpp) |
 | 14 | [Minimum Number of Changes to Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | LeetCode #3174 | [C++](./leetcode/Medium/minimum-number-of-changes-to-make-binary-string-beautiful/minimum-number-of-changes-to-make-binary-string-beautiful.cpp) |
+| 15 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 
 ## Tree
 
@@ -421,6 +427,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 3 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | LeetCode #3823 | [C++](./leetcode/Medium/count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.cpp) |
 | 4 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
 | 5 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | LeetCode #2198 | [C++](./leetcode/Hard/process-restricted-friend-requests/process-restricted-friend-requests.cpp) |
+| 6 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 
 ---
 *Synced automatically using [CodeSync](https://github.com/pardeep1916P/codeSync).*
