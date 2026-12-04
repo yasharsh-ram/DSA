@@ -404,6 +404,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 13 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | LeetCode #2361 | [C++](./leetcode/Easy/calculate-digit-sum-of-a-string/calculate-digit-sum-of-a-string.cpp) |
 | 14 | [Minimum Number of Changes to Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | LeetCode #3174 | [C++](./leetcode/Medium/minimum-number-of-changes-to-make-binary-string-beautiful/minimum-number-of-changes-to-make-binary-string-beautiful.cpp) |
 | 15 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
+| 16 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | LeetCode #4264 | [C++](./leetcode/Easy/first-matching-character-from-both-ends/first-matching-character-from-both-ends.cpp) |
 
 ## Tree
 
@@ -417,6 +418,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | LeetCode #1486 | [C++](./leetcode/Easy/find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.cpp) |
+| 2 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | LeetCode #4264 | [C++](./leetcode/Easy/first-matching-character-from-both-ends/first-matching-character-from-both-ends.cpp) |
 
 ## Union-Find
 
