@@ -42,6 +42,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 34 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | LeetCode #3745 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.cpp) |
 | 35 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | LeetCode #1459 | [C++](./leetcode/Medium/apply-discount-every-n-orders/apply-discount-every-n-orders.cpp) |
 | 36 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
+| 37 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
 
 ## Backtracking
 
@@ -133,6 +134,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 3 | [Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | LeetCode #4209 | [C++](./leetcode/Hard/palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.cpp) |
 | 4 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
 | 5 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
+| 6 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
 
 ## Design
 
@@ -175,6 +177,18 @@ This repository contains my solutions to coding problems from platforms like Lee
 | :--- | :--- | :--- | :--- |
 | 1 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
 
+## Eulerian Circuit
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
+
+## Eulerian Path
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
+
 ## Fermat's Little Theorem
 
 | # | Problem | Platform | Language |
@@ -195,6 +209,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | :--- | :--- | :--- | :--- |
 | 1 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | LeetCode #4104 | [C++](./leetcode/Medium/shortest-path-with-at-most-k-consecutive-identical-characters/shortest-path-with-at-most-k-consecutive-identical-characters.cpp) |
 | 2 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | LeetCode #2198 | [C++](./leetcode/Hard/process-restricted-friend-requests/process-restricted-friend-requests.cpp) |
+| 3 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
 
 ## Greatest Common Divisor
 
@@ -331,6 +346,12 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 1 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | LeetCode #3163 | [C++](./leetcode/Easy/subarrays-distinct-element-sum-of-squares-i/subarrays-distinct-element-sum-of-squares-i.cpp) |
 | 2 | [Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | LeetCode #4209 | [C++](./leetcode/Hard/palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.cpp) |
 | 3 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | LeetCode #3674 | [C++](./leetcode/Hard/count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.cpp) |
+
+## Semi-Eulerian Graph
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
 
 ## Shortest Path
 
