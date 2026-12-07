@@ -5,10 +5,10 @@
       "README.md": "04dbb2105be95acbdbabeb9e5862dad46092438d"
     },
     "README.md": {
-      "": "2608b2900ca6d226fb80385347f15528d3099002"
+      "": "d2546dc38f4ab6d5648632d52d39edd43db8d1f0"
     },
     "stats.json": {
-      "": "6e7a378dec7e7f8d4064cc882adcf19e1bd832e7"
+      "": "d57a3e93521c0a29e2bb1700fa07f3f771de02ac"
     },
     "generate-parentheses": {
       "generate-parentheses.cpp": "fe120be7395f1e864b3775799bdfb9b7f162face",
@@ -246,8 +246,12 @@
     "valid-arrangement-of-pairs": {
       "valid-arrangement-of-pairs.cpp": "acb15a5cfc4c58a89a2fb9d81de1876834d2f11c",
       "README.md": "21e18f75c58c3b0c1aa065c35aa078b8c8b7e2f6"
+    },
+    "minimum-number-of-food-buckets-to-feed-the-hamsters": {
+      "minimum-number-of-food-buckets-to-feed-the-hamsters.cpp": "fbccec335030299551c32b691bed250934487ed9",
+      "README.md": "c2db8c7b4757570708956c270000802a9de80dcc"
     }
   },
-  "solved": 60,
+  "solved": 61,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0Ijp0cnVlLCJzeW5jSGlzdG9yaWNhbE9uVmlldyI6ZmFsc2UsImRlc2t0b3BOb3RpZmljYXRpb25zIjpmYWxzZSwidGhlbWUiOiJhbW9sZWQifQ=="
 }
