@@ -44,6 +44,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 36 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 | 37 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
 | 38 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | LeetCode #2342 | [C++](./leetcode/Medium/minimum-average-difference/minimum-average-difference.cpp) |
+| 39 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode #2388 | [C++](./leetcode/Medium/replace-elements-in-an-array/replace-elements-in-an-array.cpp) |
 
 ## Backtracking
 
@@ -247,6 +248,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 5 | [Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | LeetCode #2833 | [C++](./leetcode/Medium/count-zero-request-servers/count-zero-request-servers.cpp) |
 | 6 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | LeetCode #1459 | [C++](./leetcode/Medium/apply-discount-every-n-orders/apply-discount-every-n-orders.cpp) |
 | 7 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
+| 8 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode #2388 | [C++](./leetcode/Medium/replace-elements-in-an-array/replace-elements-in-an-array.cpp) |
 
 ## Heap (Priority Queue)
 
@@ -373,6 +375,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 3 | [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array/) | LeetCode #2324 | [C++](./leetcode/Medium/find-triangular-sum-of-an-array/find-triangular-sum-of-an-array.cpp) |
 | 4 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | LeetCode #3625 | [C++](./leetcode/Easy/stone-removal-game/stone-removal-game.cpp) |
 | 5 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | LeetCode #3860 | [C++](./leetcode/Medium/resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.cpp) |
+| 6 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode #2388 | [C++](./leetcode/Medium/replace-elements-in-an-array/replace-elements-in-an-array.cpp) |
 
 ## Sliding Window
 
