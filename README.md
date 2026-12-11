@@ -438,6 +438,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 16 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | LeetCode #4264 | [C++](./leetcode/Easy/first-matching-character-from-both-ends/first-matching-character-from-both-ends.cpp) |
 | 17 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | LeetCode #3860 | [C++](./leetcode/Medium/resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.cpp) |
 | 18 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | LeetCode #2191 | [C++](./leetcode/Medium/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
+| 19 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | LeetCode #4346 | [C++](./leetcode/Medium/subsequence-after-one-replacement/subsequence-after-one-replacement.cpp) |
 
 ## Tree
 
@@ -452,6 +453,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | :--- | :--- | :--- | :--- |
 | 1 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | LeetCode #1486 | [C++](./leetcode/Easy/find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.cpp) |
 | 2 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | LeetCode #4264 | [C++](./leetcode/Easy/first-matching-character-from-both-ends/first-matching-character-from-both-ends.cpp) |
+| 3 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | LeetCode #4346 | [C++](./leetcode/Medium/subsequence-after-one-replacement/subsequence-after-one-replacement.cpp) |
 
 ## Union-Find
 
