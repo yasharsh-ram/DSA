@@ -45,6 +45,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 37 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
 | 38 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | LeetCode #2342 | [C++](./leetcode/Medium/minimum-average-difference/minimum-average-difference.cpp) |
 | 39 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode #2388 | [C++](./leetcode/Medium/replace-elements-in-an-array/replace-elements-in-an-array.cpp) |
+| 40 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
 
 ## Backtracking
 
@@ -236,6 +237,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 10 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | LeetCode #3742 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.cpp) |
 | 11 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | LeetCode #3745 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.cpp) |
 | 12 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | LeetCode #2191 | [C++](./leetcode/Medium/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
+| 13 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
 
 ## Hash Table
 
@@ -290,6 +292,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 11 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | LeetCode #3625 | [C++](./leetcode/Easy/stone-removal-game/stone-removal-game.cpp) |
 | 12 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
 | 13 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | LeetCode #1406 | [C++](./leetcode/Easy/subtract-the-product-and-sum-of-digits-of-an-integer/subtract-the-product-and-sum-of-digits-of-an-integer.cpp) |
+| 14 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
 
 ## Matrix
 
@@ -401,6 +404,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 9 | [Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | LeetCode #3298 | [C++](./leetcode/Hard/maximize-consecutive-elements-in-an-array-after-modification/maximize-consecutive-elements-in-an-array-after-modification.cpp) |
 | 10 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | LeetCode #3745 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.cpp) |
 | 11 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
+| 12 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
 
 ## Stack
 
