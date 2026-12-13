@@ -443,6 +443,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 17 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | LeetCode #3860 | [C++](./leetcode/Medium/resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.cpp) |
 | 18 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | LeetCode #2191 | [C++](./leetcode/Medium/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 | 19 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | LeetCode #4346 | [C++](./leetcode/Medium/subsequence-after-one-replacement/subsequence-after-one-replacement.cpp) |
+| 20 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | LeetCode #1954 | [C++](./leetcode/Easy/replace-all-digits-with-characters/replace-all-digits-with-characters.cpp) |
 
 ## Tree
 
