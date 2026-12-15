@@ -5,10 +5,10 @@
       "README.md": "04dbb2105be95acbdbabeb9e5862dad46092438d"
     },
     "README.md": {
-      "": "8181d5cfdbf5764105921691ffb2a0985625cc06"
+      "": "29ab6c9852d2bb4e0e026869a4e4627f20c4f2d9"
     },
     "stats.json": {
-      "": "9fd178c8e3e731ab17aea7f7eab9873ef5afc88b"
+      "": "36f12864a56a4d3888d33cff832ef783f66a8764"
     },
     "generate-parentheses": {
       "generate-parentheses.cpp": "fe120be7395f1e864b3775799bdfb9b7f162face",
@@ -278,8 +278,12 @@
     "count-fertile-pyramids-in-a-land": {
       "count-fertile-pyramids-in-a-land.cpp": "8b2fa547856193739cc26e54c60d4ad8ec9654fc",
       "README.md": "7d0f6c9dcc174ae04ccd2daa098c666f547cb593"
+    },
+    "find-all-groups-of-farmland": {
+      "find-all-groups-of-farmland.cpp": "8f89ffcc496a6e480f8764c6a83f6d18db73e107",
+      "README.md": "65eea35911b497bd65a575d0d820cd99231f7384"
     }
   },
-  "solved": 68,
+  "solved": 69,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0Ijp0cnVlLCJzeW5jSGlzdG9yaWNhbE9uVmlldyI6ZmFsc2UsImRlc2t0b3BOb3RpZmljYXRpb25zIjpmYWxzZSwidGhlbWUiOiJhbW9sZWQifQ=="
 }

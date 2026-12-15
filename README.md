@@ -47,6 +47,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 39 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode #2388 | [C++](./leetcode/Medium/replace-elements-in-an-array/replace-elements-in-an-array.cpp) |
 | 40 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 41 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | LeetCode #2193 | [C++](./leetcode/Hard/count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.cpp) |
+| 42 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | LeetCode #2103 | [C++](./leetcode/Medium/find-all-groups-of-farmland/find-all-groups-of-farmland.cpp) |
 
 ## Backtracking
 
@@ -114,6 +115,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 3 | [Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | LeetCode #3823 | [C++](./leetcode/Medium/count-islands-with-total-value-divisible-by-k/count-islands-with-total-value-divisible-by-k.cpp) |
 | 4 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
 | 5 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
+| 6 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | LeetCode #2103 | [C++](./leetcode/Medium/find-all-groups-of-farmland/find-all-groups-of-farmland.cpp) |
 
 ## Combinatorics
 
@@ -139,6 +141,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 4 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
 | 5 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 | 6 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
+| 7 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | LeetCode #2103 | [C++](./leetcode/Medium/find-all-groups-of-farmland/find-all-groups-of-farmland.cpp) |
 
 ## Design
 
@@ -306,6 +309,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 4 | [Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | LeetCode #3938 | [C++](./leetcode/Medium/twisted-mirror-path-count/twisted-mirror-path-count.cpp) |
 | 5 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
 | 6 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | LeetCode #2193 | [C++](./leetcode/Hard/count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.cpp) |
+| 7 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | LeetCode #2103 | [C++](./leetcode/Medium/find-all-groups-of-farmland/find-all-groups-of-farmland.cpp) |
 
 ## Memoization
 
