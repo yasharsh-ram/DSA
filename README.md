@@ -48,6 +48,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 40 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 41 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | LeetCode #2193 | [C++](./leetcode/Hard/count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.cpp) |
 | 42 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | LeetCode #2103 | [C++](./leetcode/Medium/find-all-groups-of-farmland/find-all-groups-of-farmland.cpp) |
+| 43 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | LeetCode #4098 | [C++](./leetcode/Medium/longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
 
 ## Backtracking
 
@@ -173,6 +174,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 11 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | LeetCode #3742 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-i/maximum-number-of-items-from-sale-i.cpp) |
 | 12 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | LeetCode #2191 | [C++](./leetcode/Medium/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 | 13 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | LeetCode #2193 | [C++](./leetcode/Hard/count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.cpp) |
+| 14 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | LeetCode #4098 | [C++](./leetcode/Medium/longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
 
 ## Enumeration
 
