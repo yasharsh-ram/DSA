@@ -5,10 +5,10 @@
       "README.md": "04dbb2105be95acbdbabeb9e5862dad46092438d"
     },
     "README.md": {
-      "": "0f7d17f1e44167ead881edcf38aa1463e48f5e8b"
+      "": "81328d0be09a8660b547cf87f99a15a9dc764318"
     },
     "stats.json": {
-      "": "c8ce7a6233ab8e94f27784f1169ba04b9a21701e"
+      "": "451ed1df2d848402cbcf6abcd8c8dc0c6cffea02"
     },
     "generate-parentheses": {
       "generate-parentheses.cpp": "fe120be7395f1e864b3775799bdfb9b7f162face",
@@ -286,8 +286,12 @@
     "longest-non-decreasing-subarray-after-replacing-at-most-one-element": {
       "longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp": "11ce8bdf5e5015150bf98289d903d1e647d7ed3b",
       "README.md": "f44beea59d44a3385ff3373444211ab4bcb179f9"
+    },
+    "longest-arithmetic-sequence-after-changing-at-most-one-element": {
+      "longest-arithmetic-sequence-after-changing-at-most-one-element.cpp": "b570aac43f92b9cc3120eacce98b7bbe52226ce0",
+      "README.md": "0fd8d50767ae52e1651f869356a601ed08301d81"
     }
   },
-  "solved": 70,
+  "solved": 71,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0Ijp0cnVlLCJzeW5jSGlzdG9yaWNhbE9uVmlldyI6ZmFsc2UsImRlc2t0b3BOb3RpZmljYXRpb25zIjpmYWxzZSwidGhlbWUiOiJhbW9sZWQifQ=="
 }

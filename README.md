@@ -49,6 +49,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 41 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | LeetCode #2193 | [C++](./leetcode/Hard/count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.cpp) |
 | 42 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | LeetCode #2103 | [C++](./leetcode/Medium/find-all-groups-of-farmland/find-all-groups-of-farmland.cpp) |
 | 43 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | LeetCode #4098 | [C++](./leetcode/Medium/longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
+| 44 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | LeetCode #4230 | [C++](./leetcode/Medium/longest-arithmetic-sequence-after-changing-at-most-one-element/longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) |
 
 ## Backtracking
 
@@ -181,6 +182,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Sum of Squares of Special Elements ](https://leetcode.com/problems/sum-of-squares-of-special-elements/) | LeetCode #2844 | [C++](./leetcode/Easy/sum-of-squares-of-special-elements/sum-of-squares-of-special-elements.cpp) |
+| 2 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | LeetCode #4230 | [C++](./leetcode/Medium/longest-arithmetic-sequence-after-changing-at-most-one-element/longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) |
 
 ## Euclidean Algorithm
 
