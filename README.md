@@ -50,6 +50,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 42 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | LeetCode #2103 | [C++](./leetcode/Medium/find-all-groups-of-farmland/find-all-groups-of-farmland.cpp) |
 | 43 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | LeetCode #4098 | [C++](./leetcode/Medium/longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
 | 44 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | LeetCode #4230 | [C++](./leetcode/Medium/longest-arithmetic-sequence-after-changing-at-most-one-element/longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) |
+| 45 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | LeetCode #3765 | [C++](./leetcode/Hard/minimum-cost-to-divide-array-into-subarrays/minimum-cost-to-divide-array-into-subarrays.cpp) |
 
 ## Backtracking
 
@@ -176,6 +177,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 12 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | LeetCode #2191 | [C++](./leetcode/Medium/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 | 13 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | LeetCode #2193 | [C++](./leetcode/Hard/count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.cpp) |
 | 14 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | LeetCode #4098 | [C++](./leetcode/Medium/longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
+| 15 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | LeetCode #3765 | [C++](./leetcode/Hard/minimum-cost-to-divide-array-into-subarrays/minimum-cost-to-divide-array-into-subarrays.cpp) |
 
 ## Enumeration
 
@@ -284,6 +286,12 @@ This repository contains my solutions to coding problems from platforms like Lee
 | :--- | :--- | :--- | :--- |
 | 1 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
 
+## Li Chao Tree
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | LeetCode #3765 | [C++](./leetcode/Hard/minimum-cost-to-divide-array-into-subarrays/minimum-cost-to-divide-array-into-subarrays.cpp) |
+
 ## Math
 
 | # | Problem | Platform | Language |
@@ -353,6 +361,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 1 | [Minimum Positive Sum Subarray ](https://leetcode.com/problems/minimum-positive-sum-subarray/) | LeetCode #3644 | [C++](./leetcode/Easy/minimum-positive-sum-subarray/minimum-positive-sum-subarray.cpp) |
 | 2 | [Number of Sub-arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | LeetCode #1631 | [C++](./leetcode/Medium/number-of-sub-arrays-with-odd-sum/number-of-sub-arrays-with-odd-sum.cpp) |
 | 3 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | LeetCode #2342 | [C++](./leetcode/Medium/minimum-average-difference/minimum-average-difference.cpp) |
+| 4 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | LeetCode #3765 | [C++](./leetcode/Hard/minimum-cost-to-divide-array-into-subarrays/minimum-cost-to-divide-array-into-subarrays.cpp) |
 
 ## Queue
 
