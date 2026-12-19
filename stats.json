@@ -5,10 +5,10 @@
       "README.md": "04dbb2105be95acbdbabeb9e5862dad46092438d"
     },
     "README.md": {
-      "": "996940c142add2639976bca57a28fca403234886"
+      "": "ca6c9e6d6d0ac016f73a68c0578d49d2af784be2"
     },
     "stats.json": {
-      "": "d9a4163211e10ca09bf63459950c9e8505a4ca58"
+      "": "6c7f3490c21911094633810479af78983000e7d4"
     },
     "generate-parentheses": {
       "generate-parentheses.cpp": "fe120be7395f1e864b3775799bdfb9b7f162face",
@@ -294,8 +294,12 @@
     "minimum-cost-to-divide-array-into-subarrays": {
       "minimum-cost-to-divide-array-into-subarrays.cpp": "1db0d0fe3c1d8cc44f98e4ba2a686570f2dba976",
       "README.md": "bf7af2f61c7bf67bd4c1d160c35f64eeb47bed84"
+    },
+    "check-if-string-is-a-prefix-of-array": {
+      "check-if-string-is-a-prefix-of-array.cpp": "e039d4c3e095fdc5bfcdd06e65711b1448450133",
+      "README.md": "50dc7fee6b38efe4f507682a5317cc6f38105c9b"
     }
   },
-  "solved": 72,
+  "solved": 73,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0Ijp0cnVlLCJzeW5jSGlzdG9yaWNhbE9uVmlldyI6ZmFsc2UsImRlc2t0b3BOb3RpZmljYXRpb25zIjpmYWxzZSwidGhlbWUiOiJhbW9sZWQifQ=="
 }

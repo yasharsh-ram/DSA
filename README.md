@@ -51,6 +51,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 43 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | LeetCode #4098 | [C++](./leetcode/Medium/longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
 | 44 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | LeetCode #4230 | [C++](./leetcode/Medium/longest-arithmetic-sequence-after-changing-at-most-one-element/longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) |
 | 45 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | LeetCode #3765 | [C++](./leetcode/Hard/minimum-cost-to-divide-array-into-subarrays/minimum-cost-to-divide-array-into-subarrays.cpp) |
+| 46 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | LeetCode #2093 | [C++](./leetcode/Easy/check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.cpp) |
 
 ## Backtracking
 
@@ -464,6 +465,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 18 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | LeetCode #2191 | [C++](./leetcode/Medium/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 | 19 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | LeetCode #4346 | [C++](./leetcode/Medium/subsequence-after-one-replacement/subsequence-after-one-replacement.cpp) |
 | 20 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | LeetCode #1954 | [C++](./leetcode/Easy/replace-all-digits-with-characters/replace-all-digits-with-characters.cpp) |
+| 21 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | LeetCode #2093 | [C++](./leetcode/Easy/check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.cpp) |
 
 ## Tree
 
@@ -479,6 +481,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 1 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | LeetCode #1486 | [C++](./leetcode/Easy/find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.cpp) |
 | 2 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | LeetCode #4264 | [C++](./leetcode/Easy/first-matching-character-from-both-ends/first-matching-character-from-both-ends.cpp) |
 | 3 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | LeetCode #4346 | [C++](./leetcode/Medium/subsequence-after-one-replacement/subsequence-after-one-replacement.cpp) |
+| 4 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | LeetCode #2093 | [C++](./leetcode/Easy/check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.cpp) |
 
 ## Union-Find
 
