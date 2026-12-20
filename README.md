@@ -52,6 +52,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 44 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | LeetCode #4230 | [C++](./leetcode/Medium/longest-arithmetic-sequence-after-changing-at-most-one-element/longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) |
 | 45 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | LeetCode #3765 | [C++](./leetcode/Hard/minimum-cost-to-divide-array-into-subarrays/minimum-cost-to-divide-array-into-subarrays.cpp) |
 | 46 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | LeetCode #2093 | [C++](./leetcode/Easy/check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.cpp) |
+| 47 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | LeetCode #2227 | [C++](./leetcode/Medium/sum-of-subarray-ranges/sum-of-subarray-ranges.cpp) |
 
 ## Backtracking
 
@@ -341,6 +342,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | LeetCode #3674 | [C++](./leetcode/Hard/count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.cpp) |
+| 2 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | LeetCode #2227 | [C++](./leetcode/Medium/sum-of-subarray-ranges/sum-of-subarray-ranges.cpp) |
 
 ## Number Theory
 
@@ -440,6 +442,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 7 | [Minimum Insertions to Balance a Parentheses String](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | LeetCode #1648 | [C++](./leetcode/Medium/minimum-insertions-to-balance-a-parentheses-string/minimum-insertions-to-balance-a-parentheses-string.cpp) |
 | 8 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | LeetCode #3674 | [C++](./leetcode/Hard/count-non-decreasing-subarrays-after-k-operations/count-non-decreasing-subarrays-after-k-operations.cpp) |
 | 9 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | LeetCode #3860 | [C++](./leetcode/Medium/resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.cpp) |
+| 10 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | LeetCode #2227 | [C++](./leetcode/Medium/sum-of-subarray-ranges/sum-of-subarray-ranges.cpp) |
 
 ## String
 
