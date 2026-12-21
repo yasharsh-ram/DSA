@@ -5,10 +5,10 @@
       "README.md": "04dbb2105be95acbdbabeb9e5862dad46092438d"
     },
     "README.md": {
-      "": "84105a3f19787751bbad2cc423e119c28cc0e233"
+      "": "14bf6db5032d118952044b4587a28dca1607e715"
     },
     "stats.json": {
-      "": "e457998506c31e35bc97c5f659a98acca2408817"
+      "": "9a6aa9d3e29406fd78e984ec7b3169e7c6c666f2"
     },
     "generate-parentheses": {
       "generate-parentheses.cpp": "fe120be7395f1e864b3775799bdfb9b7f162face",
@@ -302,8 +302,12 @@
     "sum-of-subarray-ranges": {
       "sum-of-subarray-ranges.cpp": "d1fcb8145dcd0d1a54866e9e28104306b019647e",
       "README.md": "eae8678eedb88a8f4652bb7f7b7a25fac64e4230"
+    },
+    "average-salary-excluding-the-minimum-and-maximum-salary": {
+      "average-salary-excluding-the-minimum-and-maximum-salary.cpp": "e9ba693c9db880b94de97414c2f374fdb494bf19",
+      "README.md": "79d14022107fafab938fa714433d9c13ae9d7e7f"
     }
   },
-  "solved": 74,
+  "solved": 75,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0Ijp0cnVlLCJzeW5jSGlzdG9yaWNhbE9uVmlldyI6ZmFsc2UsImRlc2t0b3BOb3RpZmljYXRpb25zIjpmYWxzZSwidGhlbWUiOiJhbW9sZWQifQ=="
 }
