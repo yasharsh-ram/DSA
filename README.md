@@ -136,6 +136,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
+| 2 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 
 ## Depth-First Search
 
@@ -252,6 +253,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 11 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | LeetCode #3745 | [C++](./leetcode/Medium/maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.cpp) |
 | 12 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | LeetCode #2191 | [C++](./leetcode/Medium/minimum-number-of-food-buckets-to-feed-the-hamsters/minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 | 13 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
+| 14 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 
 ## Hash Table
 
@@ -265,6 +267,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 6 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | LeetCode #1459 | [C++](./leetcode/Medium/apply-discount-every-n-orders/apply-discount-every-n-orders.cpp) |
 | 7 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 | 8 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode #2388 | [C++](./leetcode/Medium/replace-elements-in-an-array/replace-elements-in-an-array.cpp) |
+| 9 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 
 ## Heap (Priority Queue)
 
@@ -430,6 +433,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 11 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 | 12 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 13 | [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) | LeetCode #1584 | [C++](./leetcode/Easy/average-salary-excluding-the-minimum-and-maximum-salary/average-salary-excluding-the-minimum-and-maximum-salary.cpp) |
+| 14 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 
 ## Stack
 
@@ -471,6 +475,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 19 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | LeetCode #4346 | [C++](./leetcode/Medium/subsequence-after-one-replacement/subsequence-after-one-replacement.cpp) |
 | 20 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | LeetCode #1954 | [C++](./leetcode/Easy/replace-all-digits-with-characters/replace-all-digits-with-characters.cpp) |
 | 21 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | LeetCode #2093 | [C++](./leetcode/Easy/check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.cpp) |
+| 22 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 
 ## Tree
 
