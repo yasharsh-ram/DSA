@@ -182,6 +182,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 13 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | LeetCode #2193 | [C++](./leetcode/Hard/count-fertile-pyramids-in-a-land/count-fertile-pyramids-in-a-land.cpp) |
 | 14 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | LeetCode #4098 | [C++](./leetcode/Medium/longest-non-decreasing-subarray-after-replacing-at-most-one-element/longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
 | 15 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | LeetCode #3765 | [C++](./leetcode/Hard/minimum-cost-to-divide-array-into-subarrays/minimum-cost-to-divide-array-into-subarrays.cpp) |
+| 16 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | LeetCode #2340 | [C++](./leetcode/Hard/total-appeal-of-a-string/total-appeal-of-a-string.cpp) |
 
 ## Enumeration
 
@@ -268,6 +269,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 7 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 | 8 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode #2388 | [C++](./leetcode/Medium/replace-elements-in-an-array/replace-elements-in-an-array.cpp) |
 | 9 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
+| 10 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | LeetCode #2340 | [C++](./leetcode/Hard/total-appeal-of-a-string/total-appeal-of-a-string.cpp) |
 
 ## Heap (Priority Queue)
 
@@ -476,6 +478,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 20 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | LeetCode #1954 | [C++](./leetcode/Easy/replace-all-digits-with-characters/replace-all-digits-with-characters.cpp) |
 | 21 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | LeetCode #2093 | [C++](./leetcode/Easy/check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.cpp) |
 | 22 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
+| 23 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | LeetCode #2340 | [C++](./leetcode/Hard/total-appeal-of-a-string/total-appeal-of-a-string.cpp) |
 
 ## Tree
 
