@@ -112,6 +112,12 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 7 | [Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | LeetCode #957 | [C++](./leetcode/Medium/minimum-add-to-make-parentheses-valid/minimum-add-to-make-parentheses-valid.cpp) |
 | 8 | [Minimum Insertions to Balance a Parentheses String](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | LeetCode #1648 | [C++](./leetcode/Medium/minimum-insertions-to-balance-a-parentheses-string/minimum-insertions-to-balance-a-parentheses-string.cpp) |
 
+## Brainteaser
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | LeetCode #319 | [C++](./leetcode/Medium/bulb-switcher/bulb-switcher.cpp) |
+
 ## Breadth-First Search
 
 | # | Problem | Platform | Language |
@@ -318,6 +324,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 12 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
 | 13 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | LeetCode #1406 | [C++](./leetcode/Easy/subtract-the-product-and-sum-of-digits-of-an-integer/subtract-the-product-and-sum-of-digits-of-an-integer.cpp) |
 | 14 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
+| 15 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | LeetCode #319 | [C++](./leetcode/Medium/bulb-switcher/bulb-switcher.cpp) |
 
 ## Matrix
 

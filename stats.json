@@ -5,10 +5,10 @@
       "README.md": "04dbb2105be95acbdbabeb9e5862dad46092438d"
     },
     "README.md": {
-      "": "16f4af4362fdf2d5a0691c805b0eacabca7fbcad"
+      "": "076e50e30771db85e2fcabe5c1df6c6f85f267cc"
     },
     "stats.json": {
-      "": "7fb31f02f3bbd8644da0affc401b0a8e1a058246"
+      "": "cd78d52b80483cfeec70dd875173880f11961584"
     },
     "generate-parentheses": {
       "generate-parentheses.cpp": "fe120be7395f1e864b3775799bdfb9b7f162face",
@@ -314,8 +314,12 @@
     "total-appeal-of-a-string": {
       "total-appeal-of-a-string.cpp": "0e8ace11e75791f23e42f1d6615909fe9acfb951",
       "README.md": "f756fbafe9028ac28b55424b89bfecdb2a425916"
+    },
+    "bulb-switcher": {
+      "bulb-switcher.cpp": "09572d4fe61670b64e6fb2a704473c0e3a3d341b",
+      "README.md": "93a6690445240135e9764c11d7fac9edb37ba058"
     }
   },
-  "solved": 77,
+  "solved": 78,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0Ijp0cnVlLCJzeW5jSGlzdG9yaWNhbE9uVmlldyI6ZmFsc2UsImRlc2t0b3BOb3RpZmljYXRpb25zIjpmYWxzZSwidGhlbWUiOiJhbW9sZWQifQ=="
 }
