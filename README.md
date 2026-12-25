@@ -98,6 +98,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 2 | [Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | LeetCode #3950 | [C++](./leetcode/Medium/maximum-k-to-sort-a-permutation/maximum-k-to-sort-a-permutation.cpp) |
 | 3 | [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | LeetCode #4205 | [C++](./leetcode/Medium/minimum-xor-path-in-a-grid/minimum-xor-path-in-a-grid.cpp), [Python](./leetcode/Medium/minimum-xor-path-in-a-grid/minimum-xor-path-in-a-grid.py) |
 | 4 | [Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | LeetCode #4209 | [C++](./leetcode/Hard/palindromic-path-queries-in-a-tree/palindromic-path-queries-in-a-tree.cpp) |
+| 5 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | LeetCode #672 | [C++](./leetcode/Medium/bulb-switcher-ii/bulb-switcher-ii.cpp) |
 
 ## Bracket Sequences
 
@@ -128,6 +129,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 4 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
 | 5 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 | 6 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | LeetCode #2103 | [C++](./leetcode/Medium/find-all-groups-of-farmland/find-all-groups-of-farmland.cpp) |
+| 7 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | LeetCode #672 | [C++](./leetcode/Medium/bulb-switcher-ii/bulb-switcher-ii.cpp) |
 
 ## Combinatorics
 
@@ -155,6 +157,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 5 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | LeetCode #1308 | [C++](./leetcode/Medium/smallest-string-with-swaps/smallest-string-with-swaps.cpp) |
 | 6 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
 | 7 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | LeetCode #2103 | [C++](./leetcode/Medium/find-all-groups-of-farmland/find-all-groups-of-farmland.cpp) |
+| 8 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | LeetCode #672 | [C++](./leetcode/Medium/bulb-switcher-ii/bulb-switcher-ii.cpp) |
 
 ## Design
 
@@ -325,6 +328,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 13 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | LeetCode #1406 | [C++](./leetcode/Easy/subtract-the-product-and-sum-of-digits-of-an-integer/subtract-the-product-and-sum-of-digits-of-an-integer.cpp) |
 | 14 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 15 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | LeetCode #319 | [C++](./leetcode/Medium/bulb-switcher/bulb-switcher.cpp) |
+| 16 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | LeetCode #672 | [C++](./leetcode/Medium/bulb-switcher-ii/bulb-switcher-ii.cpp) |
 
 ## Matrix
 
