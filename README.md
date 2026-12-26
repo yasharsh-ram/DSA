@@ -54,6 +54,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 46 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | LeetCode #2093 | [C++](./leetcode/Easy/check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.cpp) |
 | 47 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | LeetCode #2227 | [C++](./leetcode/Medium/sum-of-subarray-ranges/sum-of-subarray-ranges.cpp) |
 | 48 | [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) | LeetCode #1584 | [C++](./leetcode/Easy/average-salary-excluding-the-minimum-and-maximum-salary/average-salary-excluding-the-minimum-and-maximum-salary.cpp) |
+| 49 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | LeetCode #4212 | [C++](./leetcode/Easy/toggle-light-bulbs/toggle-light-bulbs.cpp) |
 
 ## Backtracking
 
@@ -279,6 +280,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 8 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode #2388 | [C++](./leetcode/Medium/replace-elements-in-an-array/replace-elements-in-an-array.cpp) |
 | 9 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 | 10 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | LeetCode #2340 | [C++](./leetcode/Hard/total-appeal-of-a-string/total-appeal-of-a-string.cpp) |
+| 11 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | LeetCode #4212 | [C++](./leetcode/Easy/toggle-light-bulbs/toggle-light-bulbs.cpp) |
 
 ## Heap (Priority Queue)
 
@@ -419,6 +421,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 4 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | LeetCode #3625 | [C++](./leetcode/Easy/stone-removal-game/stone-removal-game.cpp) |
 | 5 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | LeetCode #3860 | [C++](./leetcode/Medium/resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.cpp) |
 | 6 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode #2388 | [C++](./leetcode/Medium/replace-elements-in-an-array/replace-elements-in-an-array.cpp) |
+| 7 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | LeetCode #4212 | [C++](./leetcode/Easy/toggle-light-bulbs/toggle-light-bulbs.cpp) |
 
 ## Sliding Window
 
@@ -447,6 +450,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 12 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 13 | [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) | LeetCode #1584 | [C++](./leetcode/Easy/average-salary-excluding-the-minimum-and-maximum-salary/average-salary-excluding-the-minimum-and-maximum-salary.cpp) |
 | 14 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
+| 15 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | LeetCode #4212 | [C++](./leetcode/Easy/toggle-light-bulbs/toggle-light-bulbs.cpp) |
 
 ## Stack
 

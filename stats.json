@@ -5,10 +5,10 @@
       "README.md": "04dbb2105be95acbdbabeb9e5862dad46092438d"
     },
     "README.md": {
-      "": "1824aebf55566692db2235f47ac9bbb084673450"
+      "": "95a65bb40e4e8d4873e6096e02f3f3e2daa59563"
     },
     "stats.json": {
-      "": "5643b21ca493fdd6ec0c0fc5b065b6e44b886e7c"
+      "": "a0dea9cca193b7db756978f97c4e900922ec26c0"
     },
     "generate-parentheses": {
       "generate-parentheses.cpp": "fe120be7395f1e864b3775799bdfb9b7f162face",
@@ -322,8 +322,12 @@
     "bulb-switcher-ii": {
       "bulb-switcher-ii.cpp": "306bd877cb51a70dc539b6c3e1fe252a6bd50729",
       "README.md": "76564d8b7b3f9cc0dcacff21569f19eddf6443ae"
+    },
+    "toggle-light-bulbs": {
+      "toggle-light-bulbs.cpp": "d613c32d73053041066342ca821789552b7d6588",
+      "README.md": "8524311760260b6fc863480a8e878b4b03d92f65"
     }
   },
-  "solved": 79,
+  "solved": 80,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0Ijp0cnVlLCJzeW5jSGlzdG9yaWNhbE9uVmlldyI6ZmFsc2UsImRlc2t0b3BOb3RpZmljYXRpb25zIjpmYWxzZSwidGhlbWUiOiJhbW9sZWQifQ=="
 }
