@@ -331,6 +331,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 14 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | LeetCode #4101 | [C++](./leetcode/Medium/maximum-product-of-three-elements-after-one-replacement/maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 15 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | LeetCode #319 | [C++](./leetcode/Medium/bulb-switcher/bulb-switcher.cpp) |
 | 16 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | LeetCode #672 | [C++](./leetcode/Medium/bulb-switcher-ii/bulb-switcher-ii.cpp) |
+| 17 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode #4275 | [C++](./leetcode/Easy/traffic-signal-color/traffic-signal-color.cpp) |
 
 ## Matrix
 
@@ -422,6 +423,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 5 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | LeetCode #3860 | [C++](./leetcode/Medium/resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.cpp) |
 | 6 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | LeetCode #2388 | [C++](./leetcode/Medium/replace-elements-in-an-array/replace-elements-in-an-array.cpp) |
 | 7 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | LeetCode #4212 | [C++](./leetcode/Easy/toggle-light-bulbs/toggle-light-bulbs.cpp) |
+| 8 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode #4275 | [C++](./leetcode/Easy/traffic-signal-color/traffic-signal-color.cpp) |
 
 ## Sliding Window
 
@@ -494,6 +496,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 21 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | LeetCode #2093 | [C++](./leetcode/Easy/check-if-string-is-a-prefix-of-array/check-if-string-is-a-prefix-of-array.cpp) |
 | 22 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 | 23 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | LeetCode #2340 | [C++](./leetcode/Hard/total-appeal-of-a-string/total-appeal-of-a-string.cpp) |
+| 24 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode #4275 | [C++](./leetcode/Easy/traffic-signal-color/traffic-signal-color.cpp) |
 
 ## Tree
 
