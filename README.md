@@ -55,6 +55,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 47 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | LeetCode #2227 | [C++](./leetcode/Medium/sum-of-subarray-ranges/sum-of-subarray-ranges.cpp) |
 | 48 | [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) | LeetCode #1584 | [C++](./leetcode/Easy/average-salary-excluding-the-minimum-and-maximum-salary/average-salary-excluding-the-minimum-and-maximum-salary.cpp) |
 | 49 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | LeetCode #4212 | [C++](./leetcode/Easy/toggle-light-bulbs/toggle-light-bulbs.cpp) |
+| 50 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | LeetCode #4330 | [C++](./leetcode/Medium/minimum-lights-to-illuminate-a-road/minimum-lights-to-illuminate-a-road.cpp) |
 
 ## Backtracking
 
@@ -385,6 +386,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 2 | [Number of Sub-arrays With Odd Sum](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/) | LeetCode #1631 | [C++](./leetcode/Medium/number-of-sub-arrays-with-odd-sum/number-of-sub-arrays-with-odd-sum.cpp) |
 | 3 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | LeetCode #2342 | [C++](./leetcode/Medium/minimum-average-difference/minimum-average-difference.cpp) |
 | 4 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | LeetCode #3765 | [C++](./leetcode/Hard/minimum-cost-to-divide-array-into-subarrays/minimum-cost-to-divide-array-into-subarrays.cpp) |
+| 5 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | LeetCode #4330 | [C++](./leetcode/Medium/minimum-lights-to-illuminate-a-road/minimum-lights-to-illuminate-a-road.cpp) |
 
 ## Queue
 
