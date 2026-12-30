@@ -56,6 +56,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 48 | [Average Salary Excluding the Minimum and Maximum Salary](https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/) | LeetCode #1584 | [C++](./leetcode/Easy/average-salary-excluding-the-minimum-and-maximum-salary/average-salary-excluding-the-minimum-and-maximum-salary.cpp) |
 | 49 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | LeetCode #4212 | [C++](./leetcode/Easy/toggle-light-bulbs/toggle-light-bulbs.cpp) |
 | 50 | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | LeetCode #4330 | [C++](./leetcode/Medium/minimum-lights-to-illuminate-a-road/minimum-lights-to-illuminate-a-road.cpp) |
+| 51 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | LeetCode #2163 | [C++](./leetcode/Easy/kth-distinct-string-in-an-array/kth-distinct-string-in-an-array.cpp) |
 
 ## Backtracking
 
@@ -147,6 +148,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | :--- | :--- | :--- | :--- |
 | 1 | [Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | LeetCode #1396 | [C++](./leetcode/Medium/count-servers-that-communicate/count-servers-that-communicate.cpp) |
 | 2 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
+| 3 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | LeetCode #2163 | [C++](./leetcode/Easy/kth-distinct-string-in-an-array/kth-distinct-string-in-an-array.cpp) |
 
 ## Depth-First Search
 
@@ -282,6 +284,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 9 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 | 10 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | LeetCode #2340 | [C++](./leetcode/Hard/total-appeal-of-a-string/total-appeal-of-a-string.cpp) |
 | 11 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | LeetCode #4212 | [C++](./leetcode/Easy/toggle-light-bulbs/toggle-light-bulbs.cpp) |
+| 12 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | LeetCode #2163 | [C++](./leetcode/Easy/kth-distinct-string-in-an-array/kth-distinct-string-in-an-array.cpp) |
 
 ## Heap (Priority Queue)
 
@@ -499,6 +502,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 22 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | LeetCode #3871 | [C++](./leetcode/Easy/minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 | 23 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | LeetCode #2340 | [C++](./leetcode/Hard/total-appeal-of-a-string/total-appeal-of-a-string.cpp) |
 | 24 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | LeetCode #4275 | [C++](./leetcode/Easy/traffic-signal-color/traffic-signal-color.cpp) |
+| 25 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | LeetCode #2163 | [C++](./leetcode/Easy/kth-distinct-string-in-an-array/kth-distinct-string-in-an-array.cpp) |
 
 ## Tree
 

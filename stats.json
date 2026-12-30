@@ -5,10 +5,10 @@
       "README.md": "04dbb2105be95acbdbabeb9e5862dad46092438d"
     },
     "README.md": {
-      "": "83ecd3ab72cc1ef884f7d3f597a97adf00d8e9db"
+      "": "1e0fabe7db8fc2a48107996c5fec71e2ca9e4094"
     },
     "stats.json": {
-      "": "b54f1bc010348d26aace192f38c34a39c767be9c"
+      "": "61eda0d17bbdc6f32e70ec9769ea06dbe5d9a58a"
     },
     "generate-parentheses": {
       "generate-parentheses.cpp": "fe120be7395f1e864b3775799bdfb9b7f162face",
@@ -334,8 +334,12 @@
     "minimum-lights-to-illuminate-a-road": {
       "minimum-lights-to-illuminate-a-road.cpp": "7b978a769731ef6d46b4e72eb2ab80fadccf6dce",
       "README.md": "baa0be374448b34bd124dc40e0c5add3e7833bf2"
+    },
+    "kth-distinct-string-in-an-array": {
+      "kth-distinct-string-in-an-array.cpp": "24761e39f40eb94333cd36d319117b7179ccb2a0",
+      "README.md": "4d4051d3e73feeae6ed4c3b215f9b3b150f8c720"
     }
   },
-  "solved": 82,
+  "solved": 83,
   "codesync_state": "cs:eyJsYXlvdXQiOiJkaWZmaWN1bHR5Iiwic3luY09uQWNjZXB0Ijp0cnVlLCJzeW5jSGlzdG9yaWNhbE9uVmlldyI6ZmFsc2UsImRlc2t0b3BOb3RpZmljYXRpb25zIjpmYWxzZSwidGhlbWUiOiJhbW9sZWQifQ=="
 }
