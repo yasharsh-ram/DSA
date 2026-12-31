@@ -243,6 +243,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 1 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | LeetCode #4104 | [C++](./leetcode/Medium/shortest-path-with-at-most-k-consecutive-identical-characters/shortest-path-with-at-most-k-consecutive-identical-characters.cpp) |
 | 2 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | LeetCode #2198 | [C++](./leetcode/Hard/process-restricted-friend-requests/process-restricted-friend-requests.cpp) |
 | 3 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | LeetCode #2201 | [C++](./leetcode/Hard/valid-arrangement-of-pairs/valid-arrangement-of-pairs.cpp) |
+| 4 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | LeetCode #1916 | [C++](./leetcode/Easy/find-center-of-star-graph/find-center-of-star-graph.cpp) |
 
 ## Greatest Common Divisor
 
