@@ -80,6 +80,7 @@ This repository contains my solutions to coding problems from platforms like Lee
 | 2 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | LeetCode #2210 | [C++](./leetcode/Easy/find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.cpp) |
 | 3 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | LeetCode #1486 | [C++](./leetcode/Easy/find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.cpp) |
 | 4 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
+| 5 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | LeetCode #278 | [C++](./leetcode/Easy/first-bad-version/first-bad-version.cpp) |
 
 ## Binary Search Tree
 
@@ -303,6 +304,12 @@ This repository contains my solutions to coding problems from platforms like Lee
 | # | Problem | Platform | Language |
 | :--- | :--- | :--- | :--- |
 | 1 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | LeetCode #1307 | [C++](./leetcode/Medium/ugly-number-iii/ugly-number-iii.cpp) |
+
+## Interactive
+
+| # | Problem | Platform | Language |
+| :--- | :--- | :--- | :--- |
+| 1 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | LeetCode #278 | [C++](./leetcode/Easy/first-bad-version/first-bad-version.cpp) |
 
 ## Least Common Multiple
 
